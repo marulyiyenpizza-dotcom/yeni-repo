@@ -2,8 +2,8 @@ test dosyası oluşturuldu.
 
 
 
+deney
 
 
 
-
-denem
+deneme
